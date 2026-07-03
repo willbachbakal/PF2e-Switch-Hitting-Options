@@ -1,10 +1,10 @@
 {
-  "id": "",
-  "title": "",
+  "id": "switch-hitting-options",
+  "title": "Switch-Hitting Options",
   "version": "#{VERSION}#",
   "library": "false",
   "compatibility": {
-    "minimum": "14",
+    "minimum": "13",
     "verified": "14",
     "maximum": "14"
   },
@@ -20,7 +20,7 @@
       }
     }
   },
-  "description": "",
+  "description": "An assortment of character options for Pathfinder Second Edition, aimed at enabling quick-draw mechanics and better use of varied weapons.",
   "authors": [
     {
       "name": "Teridax68",
@@ -29,9 +29,9 @@
   ],
   "packs": [
     {
-      "name": "",
-      "label": "",
-      "path": "packs/",
+      "name": "switch-hitting-options",
+      "label": "Switch-Hitting Options",
+      "path": "packs/switch-hitting-options",
       "type": "Item",
       "system": "pf2e",
       "flags": {}
@@ -44,5 +44,5 @@
   "manifest": "#{MANIFEST}#",
   "download": "#{DOWNLOAD}#",
   "license": "LICENSE",
-  "readme": ""
+  "readme": "https://homebrewery.naturalcrit.com/share/5md799VZ3Ul6"
 }
